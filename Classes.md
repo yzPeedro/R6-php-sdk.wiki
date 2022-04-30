@@ -1,0 +1,1 @@
+Currently this project has only two main classes that will be used by you to develop your applications, an Authentication class and a class to get all information about a Player
